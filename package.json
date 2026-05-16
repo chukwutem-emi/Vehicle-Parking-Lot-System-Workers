@@ -1,0 +1,30 @@
+{
+  "name": "vehicle-parking-lot-system-workers",
+  "version": "1.0.0",
+  "description": "\"rabbitMQ workers project\"",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "start": "node dist/workers/worker.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chukwutem-emi/Vehicle-Parking-Lot-System-Workers.git"
+  },
+  "author": "Chukwutem Stephen Emi",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/chukwutem-emi/Vehicle-Parking-Lot-System-Workers/issues"
+  },
+  "homepage": "https://github.com/chukwutem-emi/Vehicle-Parking-Lot-System-Workers#readme",
+  "devDependencies": {
+    "@types/node": "^25.8.0",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "amqplib": "^2.0.1",
+    "dotenv": "^17.4.2",
+    "resend": "^6.12.3"
+  }
+}
