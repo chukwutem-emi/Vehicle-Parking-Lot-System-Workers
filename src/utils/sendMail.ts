@@ -1,3 +1,4 @@
+import "../envConfig/env.js";
 import {Resend} from "resend";
 
 type SendMail = {
@@ -6,8 +7,11 @@ type SendMail = {
     html     : string
 };
 
+if (!process.env.RESEND_API_KEY) {
+    throw new Error("RESEND_API_KEY not defined");
+};
 const resend = new Resend(
-    process.env.RESEND_API_KEY as string
+    process.env.RESEND_API_KEY
 );
 
 export const sendMail = async ({to, subject, html}: SendMail) => {
